@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey folks, I'm TaraJFry593
 
-<!--
-**TaraJFry593/TaraJFry593** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just a dev and a terminal. ML engineer.
 
-Here are some ideas to get you started:
+### Things I'm into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- clean code
+- APIs
+- self-hosting
+
+### About me
+
+- 🌱 Learning Bulgarian and Russian
+- 💬 Ask me about CSS
+- 📍 Based in Oulu Finland
+
+### Spoken languages
+
+- Native Thai, conversational Spanish
+
+### Things I build with
+
+- Python & FastAPI
+- Python & PyTorch
+- Rust & WebAssembly
+- SQL & PostgreSQL
+- Java & Kotlin
+- Swift
+- Python, Go & Rust
